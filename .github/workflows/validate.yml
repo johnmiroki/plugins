@@ -1,0 +1,15 @@
+name: Validate Skillstack
+on: [push, pull_request]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/check-skill-taxonomy.mjs
+      - run: node scripts/check-docs.mjs
+      - run: node scripts/generate-harness-trees.mjs --check
+      - run: npm install --no-save fast-check@4.5.3
+      - run: node --disable-warning=ExperimentalWarning --test skills/*/scripts/test/*.test.ts

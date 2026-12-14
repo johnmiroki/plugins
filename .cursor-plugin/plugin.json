@@ -1,0 +1,29 @@
+{
+  "name": "skillstack",
+  "displayName": "Skillstack",
+  "version": "0.1.0",
+  "description": "Semantic, composable engineering skills with evidence-driven execution and verification.",
+  "author": {
+    "name": "John Miroki (maintainer); Lauren Tan (original pstack author)"
+  },
+  "homepage": "https://github.com/johnmiroki/skillstack",
+  "repository": "https://github.com/johnmiroki/skillstack",
+  "license": "MIT",
+  "keywords": [
+    "skillstack",
+    "engineering",
+    "workflow",
+    "principles",
+    "agent-skills",
+    "verification"
+  ],
+  "category": "developer-tools",
+  "tags": [
+    "workflow",
+    "principles",
+    "review",
+    "planning"
+  ],
+  "skills": "./skills/",
+  "agents": "./agents/"
+}
